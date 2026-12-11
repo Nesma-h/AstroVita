@@ -25,6 +25,8 @@ The app was built for the NASA Space Apps Challenge 2026 challenge ["Create Heal
 
 ## Run locally
 
+You need Node.js 24 and pnpm (if you don't have pnpm yet, run `npm install -g pnpm`).
+
 ```bash
 pnpm install
 PORT=5173 BASE_PATH=/ pnpm --filter @workspace/astro-guard run dev
